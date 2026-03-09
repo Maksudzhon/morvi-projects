@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morvi Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="light-mode">
+
+    <nav>
+        <div class="logo">Morvi<span>.</span></div>
+        <div class="nav-controls">
+            <div class="lang-switcher">
+                <span onclick="changeLanguage('en')" id="btn-en" class="active">EN</span>
+                <span onclick="changeLanguage('uz')" id="btn-uz">UZ</span>
+                <span onclick="changeLanguage('ru')" id="btn-ru">RU</span>
+            </div>
+            <button id="theme-toggle" class="theme-btn">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero-section">
+            <h1 id="title">Projects<span>.</span></h1>
+            <p id="subtitle" class="subtitle">A collection of my work and experiments.</p>
+        </section>
+
+        <div class="projects-grid" id="projects-container">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
