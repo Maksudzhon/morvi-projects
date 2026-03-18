@@ -1,7 +1,7 @@
 const projectsData = [
     {
         title: "Weather System App v3.9.3",
-        url: "https://weather-system-assistant-v3-9-3.netlify.app/", //
+        url: "https://weather-system-assistant-3-9-3bymorvi.netlify.app/", //
         links: { 
             en: "Real-time global weather tracking system.", 
             uz: "Global ob-havoni kuzatish tizimi.", 
